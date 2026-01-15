@@ -1,0 +1,16 @@
+while(!inFS.eof()){
+        cout << dataloc << endl;
+      //Open up data
+        /*ob2.open(dataloc);
+      // do some bs
+        ob2>>data;
+        while(!ob2.eof()){
+            outp + data;
+            ob2>>data;
+        }
+      //Close data file
+      ob2.close();*/
+      //go again
+      inFS>>dataloc;
+   }
+    inFS.close();

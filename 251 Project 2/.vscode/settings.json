@@ -1,0 +1,26 @@
+{
+    "files.associations": {
+        "chrono": "cpp",
+        "variant": "cpp",
+        "__locale": "cpp",
+        "__config": "cpp",
+        "string": "cpp",
+        "iosfwd": "cpp",
+        "__tree": "cpp",
+        "bitset": "cpp",
+        "set": "cpp",
+        "iostream": "cpp",
+        "__bit_reference": "cpp",
+        "__hash_table": "cpp",
+        "__split_buffer": "cpp",
+        "array": "cpp",
+        "deque": "cpp",
+        "filesystem": "cpp",
+        "initializer_list": "cpp",
+        "map": "cpp",
+        "string_view": "cpp",
+        "unordered_map": "cpp",
+        "vector": "cpp",
+        "istream": "cpp"
+    }
+}

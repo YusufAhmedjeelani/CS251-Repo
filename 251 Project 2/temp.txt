@@ -1,0 +1,55 @@
+
+
+    space space union union
+     + +  intersect intersect
+     - - minus minus
+     space + union intersect
+     space - 
+     + space
+     + -
+     - space
+     - +
+
+     THREE MODIFIER
+
+
+
+    + + + done
+    + + -done
+    + + sdone
+
+    + - +done
+    + - -done
+    + - sdone
+
+    + s +done
+    + s -done
+    + s sdone
+--------------------------------
+    - + +done
+    - + -done
+    - + sdone
+
+    - - +done
+    - - -done
+    - - sdone
+    
+    - s +done
+    - s -done
+    - s sdone
+-----------------------------
+    s + +done
+    s + -done
+    s + sdone
+
+    s - +done
+    s - -done
+    s - sdone
+    
+    s s +done
+    s s -
+    s s s
+
+
+
+    story +build grow -google
